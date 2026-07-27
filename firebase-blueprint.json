@@ -1,0 +1,53 @@
+{
+  "entities": {
+    "users": {
+      "title": "users",
+      "description": "User profiles and account settings",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "lastLoginAt": { "type": "string" }
+      },
+      "required": ["uid"]
+    },
+    "sessions": {
+      "title": "sessions",
+      "description": "Private user study sessions containing notes, flashcards, quizzes, drills, and tutor chat",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "lastStudiedAt": { "type": "string" },
+        "subject": { "type": "string" },
+        "sourceType": { "type": "string" },
+        "imagePreviewUrl": { "type": "string" },
+        "notes": { "type": "object" },
+        "flashcards": { "type": "array" },
+        "quizQuestions": { "type": "array" },
+        "recallDrills": { "type": "array" },
+        "tutorHistory": { "type": "array" },
+        "progress": { "type": "object" }
+      },
+      "required": ["id", "title"]
+    },
+    "userStats": {
+      "title": "userStats",
+      "description": "User learning statistics, streak, and counters",
+      "type": "object",
+      "properties": {
+        "studyStreakDays": { "type": "number" },
+        "lastStudyDate": { "type": "string" },
+        "totalMaterialsProcessed": { "type": "number" },
+        "totalCardsMastered": { "type": "number" },
+        "totalQuizzesCompleted": { "type": "number" },
+        "totalMinutesStudied": { "type": "number" }
+      },
+      "required": ["studyStreakDays"]
+    }
+  }
+}

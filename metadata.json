@@ -1,0 +1,6 @@
+{
+  "name": "KeyFlow AI",
+  "description": "AI-powered study platform for students to transform notes, study material, and images into structured study notes, active recall quizzes, interactive AI tutor sessions, and organized learning history.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
